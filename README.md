@@ -1,6 +1,6 @@
 # Sparky Code Quest – Web-Demo
 
-Kostenlose Demo mit 6 Leveln: **https://quran-muallem.github.io/sparky-demo/**
+Kostenlose Demo mit 6 Leveln: **https://quran-muallem.github.io/Sparky-Demo/**
 
 Die Vollversion gibt es als Android-App bei Google Play.
 Anbieter: WYAZ, Inhaber Oualid Ben Rejeb, Lühmannstr. 15B, 21075 Hamburg · sparkycodequest@gmail.com
